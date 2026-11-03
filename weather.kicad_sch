@@ -9219,7 +9219,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "WSR5R0100FEA:RESM11670X254N"
 			(at 196.342 148.59 90)
 			(hide yes)
 			(show_name no)
